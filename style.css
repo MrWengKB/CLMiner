@@ -266,6 +266,7 @@ code { background: rgba(255, 255, 255, 0.12); padding: 1px 5px; border-radius: 4
 #btn-right { grid-column: 3; grid-row: 2; }
 
 .hint { margin: 0; text-align: center; font-size: 12px; opacity: 0.55; }
+.hint a { color: inherit; white-space: nowrap; }
 
 /* ---------- 弹窗 ---------- */
 .modal {
